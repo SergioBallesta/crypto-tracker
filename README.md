@@ -1,5 +1,7 @@
 # ◈ CRYP.TO — Crypto Price Tracker
 
+[![Deploy with Vercel](https://vercel.com/button)](https://crypto-tracker-rho-khaki.vercel.app)
+
 A minimalist, terminal-inspired cryptocurrency tracker with real-time prices, portfolio management, and sparkline charts.
 
 Built with **React 18 + TypeScript + Vite + Recharts** — powered by [CoinGecko API](https://www.coingecko.com/en/api).
